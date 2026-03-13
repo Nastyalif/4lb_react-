@@ -1,0 +1,76 @@
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faqEmpty {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.faqItem {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.faqQuestion {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+}
+
+.faqQuestion:focus-visible {
+  outline: 2px solid rgba(124, 58, 237, 0.9);
+  outline-offset: 2px;
+}
+
+.faqQuestionText {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.faqChevron {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  flex: 0 0 auto;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.faqAnswerWrap {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 220ms ease;
+}
+
+.faqAnswerWrap.isOpen {
+  max-height: 220px;
+}
+
+.faqAnswer {
+  padding: 0 16px 14px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqAnswerWrap {
+    transition: none;
+  }
+}
+
